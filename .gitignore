@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+*.class
+.DS_Store
+.mcp.json
